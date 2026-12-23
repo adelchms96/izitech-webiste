@@ -45,7 +45,7 @@ export function Layout() {
       <footer className="border-t border-border py-8">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Easy Tech. All rights reserved.
+            © {new Date().getFullYear()} IZITech. All rights reserved.
           </p>
           <div className="flex gap-6">
             <button

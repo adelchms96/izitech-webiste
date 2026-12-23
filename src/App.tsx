@@ -3,6 +3,7 @@ import { Layout } from "@/components/Layout";
 import { Home } from "@/pages/Home";
 import { FlyingBallPrivacyPolicy } from "@/pages/FlyingBallPrivacyPolicy";
 import { SpassPrivacyPolicy } from "@/pages/SpassPrivacyPolicy";
+import { WingShotPrivacyPolicy } from "@/pages/WingShotPrivacyPolicy";
 
 const router = createBrowserRouter([
   {
@@ -20,6 +21,10 @@ const router = createBrowserRouter([
           {
             path: "spass",
             element: <SpassPrivacyPolicy />,
+          },
+          {
+            path: "wing-shot",
+            element: <WingShotPrivacyPolicy />,
           },
         ],
       },
